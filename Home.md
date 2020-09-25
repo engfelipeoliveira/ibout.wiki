@@ -1,6 +1,6 @@
 **API inserção dos produtos** <br>
 GET id Mercado e TOKEN e recebe por POST as demais colunas do produto <br>
-http://www.ibout.com.br/produtos/conversorpythonprogram/{idMercado}/{token} <br>
+http://www.ibout.com.br/api/produtos/conversorpythonprogram/{idMercado}/{token} <br>
 Mercado id 32 <br>
 codigo token o1gywg6zaoan31ntdwjnss <br>
 
