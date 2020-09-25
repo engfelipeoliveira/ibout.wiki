@@ -4,7 +4,9 @@ http://www.ibout.com.br/produtos/conversorpythonprogram/{idMercado}/{token}
 
 
 Banco de dados MySQL
-usuario: iboutcom_conversor
-senha: FZPkejhKZVRy
-
+url = jdbc:mysql://ibout.com.br:3306/iboutcom_conversor
+user = iboutcom_conversor
+pass = FZPkejhKZVRy
+driverClassName = com.mysql.cj.jdbc.Driver
+dialect = org.hibernate.dialect.MySQL5Dialect
 
