@@ -10,3 +10,5 @@ pass = FZPkejhKZVRy
 driverClassName = com.mysql.cj.jdbc.Driver
 dialect = org.hibernate.dialect.MySQL5Dialect
 
+Mercado id 32
+codigo token o1gywg6zaoan31ntdwjnss
