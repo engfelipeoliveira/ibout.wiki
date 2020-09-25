@@ -6,10 +6,10 @@ codigo token o1gywg6zaoan31ntdwjnss <br>
 
 
 **Banco de dados MySQL** <br>
-url = jdbc:mysql://ibout.com.br:3306/iboutcom_conversor <br>
-user = iboutcom_conversor <br>
-pass = FZPkejhKZVRy <br>
-driverClassName = com.mysql.cj.jdbc.Driver <br>
-dialect = org.hibernate.dialect.MySQL5Dialect
+* url = jdbc:mysql://ibout.com.br:3306/iboutcom_conversor
+* user = iboutcom_conversor
+* pass = FZPkejhKZVRy
+* driverClassName = com.mysql.cj.jdbc.Driver
+* dialect = org.hibernate.dialect.MySQL5Dialect
 
 
