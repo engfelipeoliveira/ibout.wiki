@@ -4,7 +4,7 @@ http://www.ibout.com.br/produtos/conversorpythonprogram/{idMercado}/{token} <br>
 Mercado id 32 <br>
 codigo token o1gywg6zaoan31ntdwjnss <br>
 
-
+[
 {
       "codigo":"7986037351519",
       "descricao":"Alface Americana Bja                              ",
