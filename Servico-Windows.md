@@ -5,3 +5,9 @@
 * Diretorio de start: C:\DEV\prj\ibout\ibout
 * Parametros: ibout.jar o1gywg6zaoan31ntdwjnss 32
 * Nome do servico: IboutConversor
+
+<br><br><br><br>
+
+nssm.exe install IboutConversor %cd%/java/bin/java.exe -jar %cd%/ibout.jar o1gywg6zaoan31ntdwjnss 32
+<br>
+nssm.exe set IboutConversor AppDirectory %cd%
