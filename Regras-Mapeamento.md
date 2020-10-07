@@ -12,5 +12,5 @@
 * vasilha: Se vasilha not null entao "S" senao "N"
 * id_estabelecimento: id do cliente informado no programa local
 * foto Se foto e null entao "img/" +  codigo + ".png" senao foto
-* unidade:
+* unidade: Se contem parametro termo peso entao retorna "KG" senao "UN"
 * visivel: Sempre 1
