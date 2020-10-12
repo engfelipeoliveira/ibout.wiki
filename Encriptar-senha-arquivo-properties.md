@@ -1,0 +1,1 @@
+java -cp jasypt-1.9.3.jar org.jasypt.intf.cli.JasyptPBEStringEncryptionCLI input="SENHA_A_ENCRIPTAR" password=ibout algorithm=PBEWithMD5AndDES
