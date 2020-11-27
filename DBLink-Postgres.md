@@ -1,4 +1,4 @@
-ertensao contrib deve estar instalada no servidor do banco de dados Postgres<br>
+extensao contrib deve estar instalada no servidor do banco de dados Postgres<br>
 CREATE EXTENSION dblink; <br>
 select pg_reload_conf(); <br><br> 
 select dblink_connect( 'dbwrpdv', 'dbname=wrpdv user=ibout password=*#ibout2020'); 
